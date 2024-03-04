@@ -1,5 +1,5 @@
-# Übersicht
-## Hier findest du Hilfe zu den befehlen
+## Übersicht
+### Hier findest du Hilfe für die Befehle
 * /has
 * /pvp
 * /hashelp
