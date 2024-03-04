@@ -1,4 +1,4 @@
-Welcome to the HASPlugin wiki!
-/has
-/pvp
+Welcome to the HASPlugin wiki!\
+/has\
+/pvp\
 /hashelp
