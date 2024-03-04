@@ -1,4 +1,4 @@
-## Hilfe zu dem /has Befehl
+**Hilfe zu dem /has Befehl**
 * **/has cancel**:
 Bricht ein laufendes Spiel ab.
 * /**has help**: 
