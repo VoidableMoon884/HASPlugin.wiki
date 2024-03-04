@@ -1,4 +1,5 @@
-# Welcome to the HASPlugin wiki!
-/has\
-/pvp\
-/hashelp
+## Übersicht
+Hier findest du Hilfe zu den Befehlen
+* /has
+* /pvp
+* /hashelp
